@@ -1,0 +1,34 @@
+@startuml casos-de-uso
+!include _estilo.iuml
+title Casos de uso
+left to right direction
+
+actor "Técnico de\nmanutenção" as Tecnico
+actor "PCM / Gestor" as PCM
+actor "Ativo\n(máquina)" as Ativo
+
+rectangle "Sistema de manutenção preditiva" {
+  usecase "Medir vibração\ne temperatura" as UC1
+  usecase "Classificar saúde\ndo ativo" as UC2
+  usecase "Acompanhar estado em\ntempo real (web / app)" as UC3
+  usecase "Analisar tendência\ne histórico" as UC4
+  usecase "Alertar perda de\ncomunicação" as UC5
+  usecase "Receber alerta crítico\nno celular" as UC6
+  usecase "Colocar / tirar ativo\nde manutenção" as UC7
+  usecase "Usar o celular como\nsensor de vibração" as UC8
+}
+
+Ativo --> UC1
+UC2 ..> UC1 : <<include>>
+Tecnico --> UC3
+Tecnico --> UC5
+Tecnico --> UC6
+Tecnico --> UC7
+Tecnico --> UC8
+UC6 ..> UC2 : <<include>>
+UC8 ..> UC1 : <<extend>>
+PCM --> UC4
+UC3 ..> UC2 : <<include>>
+UC4 ..> UC2 : <<include>>
+UC7 ..> UC2 : suspende
+@enduml

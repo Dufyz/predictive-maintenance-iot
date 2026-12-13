@@ -1,0 +1,67 @@
+name: predictive-maintenance
+
+services:
+  mosquitto:
+    image: eclipse-mosquitto:2
+    restart: unless-stopped
+    ports:
+      - "1883:1883"
+      - "9001:9001"
+    volumes:
+      - ./apps/broker/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+      - ./apps/broker/acl:/mosquitto/config/acl:ro
+      - ./apps/broker/passwd:/mosquitto/config/passwd:ro
+      - broker_dados:/mosquitto/data
+
+  # Tunel para o no rodando em wokwi.com (painel em http://localhost:4040)
+  ngrok:
+    image: ngrok/ngrok:latest
+    restart: unless-stopped
+    command: ["tcp", "mosquitto:1883", "--log", "stdout"]
+    environment:
+      NGROK_AUTHTOKEN: ${NGROK_AUTHTOKEN:-}
+    ports:
+      - "4040:4040"
+    depends_on:
+      - mosquitto
+
+  timescaledb:
+    image: timescale/timescaledb:latest-pg16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: pdm
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-pdm-local}
+      POSTGRES_DB: pdm
+    volumes:
+      - dados:/var/lib/postgresql/data
+
+  consumer:
+    build: ./apps/consumer
+    restart: unless-stopped
+    environment:
+      MQTT_HOST: mosquitto
+      MQTT_PORTA: 1883
+      MQTT_USUARIO: consumer
+      MQTT_SENHA: consumer123
+      POSTGRES_HOST: timescaledb
+      POSTGRES_PORT: 5432
+      POSTGRES_USER: pdm
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-pdm-local}
+      POSTGRES_DB: pdm
+      DB_APLICAR_SCHEMA: 1
+    depends_on:
+      - mosquitto
+      - timescaledb
+
+  dashboard:
+    image: nginx:alpine
+    restart: unless-stopped
+    ports:
+      - "8080:80"
+    volumes:
+      - ./apps/dashboard:/usr/share/nginx/html:ro
+      - ./apps/dashboard/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+
+volumes:
+  broker_dados:
+  dados:

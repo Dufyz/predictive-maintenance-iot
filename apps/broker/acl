@@ -1,0 +1,16 @@
+user admin
+topic readwrite #
+
+user esp32-07
+topic write pdm/esp32-07/#
+topic read consumer/motor-linha3-02/manutencao
+
+user consumer
+topic read pdm/#
+topic read app/#
+topic readwrite consumer/#
+
+user mobile
+topic read consumer/#
+topic write app/#
+topic write pdm/mobile/#

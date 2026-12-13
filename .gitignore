@@ -1,0 +1,8 @@
+.DS_Store
+.env
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+node_modules/
+apps/publisher/micropython.bin

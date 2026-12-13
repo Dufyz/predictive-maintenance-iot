@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="585px" preserveAspectRatio="none" style="width:968px;height:585px;" version="1.1" viewBox="0 0 968 585" width="968px" zoomAndPan="magnify"><defs/><g><text fill="#000000" font-family="DejaVu Sans" font-size="16" lengthAdjust="spacingAndGlyphs" textLength="106" x="442.5" y="14.8516">Casos de uso</text><!--MD5=[534edf712f40e41a4ed3bb9fc2f7f3b0]
+cluster Sistema de manutenção preditiva--><rect fill="#F8FAFC" height="424" rx="4" ry="4" style="stroke: #475569; stroke-width: 1.5;" width="821" x="136" y="42.625"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="250" x="421.5" y="56.6919">Sistema de manutenção preditiva</text><ellipse cx="871.7609" cy="306.526" fill="#F8FAFC" rx="68.7609" ry="24.401" style="stroke: #475569; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="93" x="825.2609" y="303.026">Medir vibração</text><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="93" x="825.2609" y="318.1588">e temperatura</text><ellipse cx="587.7411" cy="306.5689" fill="#F8FAFC" rx="71.7411" ry="22.4439" style="stroke: #475569; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="107" x="534.2411" y="305.9926">Classificar saúde</text><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="51" x="562.2411" y="321.1254">do ativo</text><ellipse cx="261.5948" cy="101.444" fill="#F8FAFC" rx="109.5948" ry="24.319" style="stroke: #475569; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="155" x="184.0948" y="98.4396">Acompanhar estado em</text><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="145" x="189.0948" y="113.5724">tempo real (web / app)</text><ellipse cx="261.6076" cy="427.774" fill="#F8FAFC" rx="79.6076" ry="22.649" style="stroke: #475569; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="118" x="202.6076" y="426.8736">Analisar tendência</text><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="66" x="228.6076" y="442.0064">e histórico</text><ellipse cx="261.5532" cy="184.6571" fill="#F8FAFC" rx="73.5532" ry="23.5321" style="stroke: #475569; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="104" x="209.5532" y="182.4131">Alertar perda de</text><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="85" x="219.0532" y="197.5459">comunicação</text><ellipse cx="261.5574" cy="265.5303" fill="#F8FAFC" rx="89.5574" ry="22.4053" style="stroke: #475569; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="135" x="194.0574" y="265.0155">Receber alerta crítico</text><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="62" x="230.5574" y="280.1484">no celular</text><ellipse cx="261.3804" cy="346.7308" fill="#F8FAFC" rx="85.3804" ry="23.6058" style="stroke: #475569; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="121" x="200.8804" y="344.378">Colocar / tirar ativo</text><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="101" x="210.8804" y="359.5108">de manutenção</text><ellipse cx="587.3142" cy="142.7434" fill="#F8FAFC" rx="92.3142" ry="24.1184" style="stroke: #475569; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="128" x="523.3142" y="139.6458">Usar o celular como</text><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="121" x="526.8142" y="154.7786">sensor de vibração</text><!--MD5=[9ff840d49ca214a73f305757e42d4e15]
+entity Tecnico--><ellipse cx="47.5" cy="148.125" fill="#E0F2FE" rx="8" ry="8" style="stroke: #475569; stroke-width: 1.5;"/><path d="M47.5,156.125 L47.5,183.125 M34.5,164.125 L60.5,164.125 M47.5,183.125 L34.5,198.125 M47.5,183.125 L60.5,198.125 " fill="none" style="stroke: #475569; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="68" x="7" y="212.6919">Técnico de</text><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="81" x="7" y="227.8247">manutenção</text><!--MD5=[6b6da70473e486b5c8b29f6714586277]
+entity PCM--><ellipse cx="47.5" cy="398.625" fill="#E0F2FE" rx="8" ry="8" style="stroke: #475569; stroke-width: 1.5;"/><path d="M47.5,406.625 L47.5,433.625 M34.5,414.625 L60.5,414.625 M47.5,433.625 L34.5,448.625 M47.5,433.625 L60.5,448.625 " fill="none" style="stroke: #475569; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="83" x="6" y="463.1919">PCM / Gestor</text><!--MD5=[7eb36fe225346d1fa583cb16610b42b2]
+entity Ativo--><ellipse cx="587.5" cy="492.125" fill="#E0F2FE" rx="8" ry="8" style="stroke: #475569; stroke-width: 1.5;"/><path d="M587.5,500.125 L587.5,527.125 M574.5,508.125 L600.5,508.125 M587.5,527.125 L574.5,542.125 M587.5,527.125 L600.5,542.125 " fill="none" style="stroke: #475569; stroke-width: 1.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="32" x="554.5" y="556.6919">Ativo</text><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="66" x="554.5" y="571.8247">(máquina)</text><!--MD5=[853fd2a847503c0e64d61cb434697286]
+link Ativo to UC1--><path d="M620.82,507.885 C638.59,496.195 660.85,481.075 680,466.625 C739.14,422.005 804.63,365.475 841.51,332.945 " fill="none" id="Ativo-&gt;UC1" style="stroke: #475569; stroke-width: 1.0;"/><polygon fill="#475569" points="845.42,329.485,836.0302,332.4568,841.6767,332.7997,841.3338,338.4462,845.42,329.485" style="stroke: #475569; stroke-width: 1.0;"/><!--MD5=[8daf02cb78117a5871462b95277c15b4]
+link UC2 to UC1--><path d="M659.06,306.625 C701.3,306.625 754.91,306.625 797.65,306.625 " fill="none" id="UC2-&gt;UC1" style="stroke: #475569; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#475569" points="802.8,306.625,793.8,302.625,797.8,306.625,793.8,310.625,802.8,306.625" style="stroke: #475569; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="61" x="711" y="302.6919">«include»</text><!--MD5=[68327834c2f21473654e9d741694df1f]
+link Tecnico to UC3--><path d="M88.32,162.415 C100.81,155.905 114.79,149.075 128,143.625 C147.02,135.775 168.07,128.495 187.69,122.275 " fill="none" id="Tecnico-&gt;UC3" style="stroke: #475569; stroke-width: 1.0;"/><polygon fill="#475569" points="192.64,120.715,182.8547,119.5982,187.8701,122.2145,185.2539,127.23,192.64,120.715" style="stroke: #475569; stroke-width: 1.0;"/><!--MD5=[76fa432ae1d99ad4d73f417ea44b8273]
+link Tecnico to UC5--><path d="M88.38,184.625 C114.9,184.625 150.63,184.625 182.66,184.625 " fill="none" id="Tecnico-&gt;UC5" style="stroke: #475569; stroke-width: 1.0;"/><polygon fill="#475569" points="187.77,184.625,178.77,180.625,182.77,184.625,178.77,188.625,187.77,184.625" style="stroke: #475569; stroke-width: 1.0;"/><!--MD5=[5cec2c5b84639de8ed7aac8884c4ee61]
+link Tecnico to UC6--><path d="M88.27,206.945 C100.76,213.465 114.76,220.265 128,225.625 C149.02,234.135 172.54,241.805 193.87,248.095 " fill="none" id="Tecnico-&gt;UC6" style="stroke: #475569; stroke-width: 1.0;"/><polygon fill="#475569" points="198.67,249.505,191.1675,243.1244,193.8739,248.0919,188.9064,250.7982,198.67,249.505" style="stroke: #475569; stroke-width: 1.0;"/><!--MD5=[40ccd05400ec843886ed1c961443556d]
+link Tecnico to UC7--><path d="M69.12,230.925 C82.57,256.275 102.39,286.365 128,305.625 C144.32,317.895 164.37,326.545 183.89,332.605 " fill="none" id="Tecnico-&gt;UC7" style="stroke: #475569; stroke-width: 1.0;"/><polygon fill="#475569" points="188.84,334.095,181.3777,327.6673,184.0528,332.6517,179.0685,335.3268,188.84,334.095" style="stroke: #475569; stroke-width: 1.0;"/><!--MD5=[92b7b7cbdf62265f690fc0d39792a246]
+link Tecnico to UC8--><path d="M64.6,138.445 C77.12,110.185 97.57,76.335 128,59.625 C266.63,-16.495 460.92,72.055 545.01,118.155 " fill="none" id="Tecnico-&gt;UC8" style="stroke: #475569; stroke-width: 1.0;"/><polygon fill="#475569" points="549.42,120.585,543.4952,112.7176,545.0492,118.1568,539.61,119.7108,549.42,120.585" style="stroke: #475569; stroke-width: 1.0;"/><!--MD5=[c67f3ace8c6f9d39de936cf6bee22f34]
+link UC6 to UC2--><path d="M341.76,275.655 C394.92,282.385 464.33,291.165 515.65,297.655 " fill="none" id="UC6-&gt;UC2" style="stroke: #475569; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#475569" points="520.87,298.315,512.4447,293.2146,515.9097,297.686,511.4383,301.1511,520.87,298.315" style="stroke: #475569; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="61" x="402.5" y="280.6919">«include»</text><!--MD5=[e2c6dc1822a813db99409771acad5f26]
+link UC8 to UC1--><path d="M626.31,164.575 C679.54,195.475 776.15,251.565 830.7,283.235 " fill="none" id="UC8-&gt;UC1" style="stroke: #475569; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#475569" points="835.2,285.845,829.4267,277.8657,830.8765,283.3336,825.4085,284.7834,835.2,285.845" style="stroke: #475569; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="60" x="711.5" y="211.6919">«extend»</text><!--MD5=[5d34a295e8975254c05aee88d3129fea]
+link PCM to UC4--><path d="M89.38,427.625 C114.17,427.625 146.73,427.625 176.78,427.625 " fill="none" id="PCM-&gt;UC4" style="stroke: #475569; stroke-width: 1.0;"/><polygon fill="#475569" points="181.97,427.625,172.97,423.625,176.97,427.625,172.97,431.625,181.97,427.625" style="stroke: #475569; stroke-width: 1.0;"/><!--MD5=[a56f9de41608a5fdd8f0f70b45a15dc1]
+link UC3 to UC2--><path d="M323.55,121.845 C339.4,128.005 356.18,135.365 371,143.625 C443.94,184.275 519.64,247.205 559,281.775 " fill="none" id="UC3-&gt;UC2" style="stroke: #475569; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#475569" points="563.15,285.445,559.0638,276.4838,559.4067,282.1303,553.7602,282.4732,563.15,285.445" style="stroke: #475569; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="61" x="402.5" y="158.6919">«include»</text><!--MD5=[808375f45a9a625fb29b5884c6a1323f]
+link UC4 to UC2--><path d="M323.81,413.455 C364.53,403.235 418.79,388.015 465,369.625 C493.77,358.175 524.73,342.065 548.2,328.995 " fill="none" id="UC4-&gt;UC2" style="stroke: #475569; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#475569" points="552.79,326.425,542.9822,327.3236,548.4253,328.8641,546.8848,334.3072,552.79,326.425" style="stroke: #475569; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="61" x="402.5" y="365.6919">«include»</text><!--MD5=[942a2fcfdb65d3a0206ab7cad7b2742a]
+link UC7 to UC2--><path d="M347.11,346.735 C383.55,345.785 426.53,343.325 465,337.625 C486.73,334.405 510.21,328.905 530.68,323.425 " fill="none" id="UC7-&gt;UC2" style="stroke: #475569; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#475569" points="535.54,322.115,525.8096,320.5923,530.7119,323.4149,527.8894,328.3172,535.54,322.115" style="stroke: #475569; stroke-width: 1.0;"/><text fill="#000000" font-family="DejaVu Sans" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="62" x="402" y="333.6919">suspende</text><!--MD5=[bdb2048db677e23d584bdd7747218cf7]
+@startuml casos-de-uso
+!pragma layout smetana
+skinparam shadowing false
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 13
+skinparam roundCorner 8
+skinparam ArrowColor #475569
+skinparam BorderColor #475569
+skinparam ClassBorderColor #475569
+skinparam ComponentBorderColor #475569
+skinparam NodeBorderColor #475569
+skinparam PackageBorderColor #475569
+skinparam ParticipantBorderColor #475569
+skinparam ActorBorderColor #475569
+skinparam UsecaseBorderColor #475569
+skinparam DatabaseBorderColor #475569
+skinparam RectangleBorderColor #475569
+skinparam CloudBorderColor #475569
+skinparam SequenceLifeLineBorderColor #94A3B8
+skinparam TitleFontSize 16
+skinparam NoteBackgroundColor #FEF9C3
+skinparam NoteBorderColor #CA8A04
+skinparam PackageBackgroundColor #F8FAFC
+skinparam ComponentBackgroundColor #E0F2FE
+skinparam NodeBackgroundColor #F1F5F9
+skinparam ClassBackgroundColor #F8FAFC
+skinparam ClassHeaderBackgroundColor #E0F2FE
+skinparam ParticipantBackgroundColor #E0F2FE
+skinparam ActorBackgroundColor #E0F2FE
+skinparam UsecaseBackgroundColor #F8FAFC
+skinparam SequenceGroupBackgroundColor #F1F5F9
+skinparam backgroundColor #FFFFFF
+title Casos de uso
+left to right direction
+
+actor "Técnico de\nmanutenção" as Tecnico
+actor "PCM / Gestor" as PCM
+actor "Ativo\n(máquina)" as Ativo
+
+rectangle "Sistema de manutenção preditiva" {
+  usecase "Medir vibração\ne temperatura" as UC1
+  usecase "Classificar saúde\ndo ativo" as UC2
+  usecase "Acompanhar estado em\ntempo real (web / app)" as UC3
+  usecase "Analisar tendência\ne histórico" as UC4
+  usecase "Alertar perda de\ncomunicação" as UC5
+  usecase "Receber alerta crítico\nno celular" as UC6
+  usecase "Colocar / tirar ativo\nde manutenção" as UC7
+  usecase "Usar o celular como\nsensor de vibração" as UC8
+}
+
+Ativo - -> UC1
+UC2 ..> UC1 : <<include>>
+Tecnico - -> UC3
+Tecnico - -> UC5
+Tecnico - -> UC6
+Tecnico - -> UC7
+Tecnico - -> UC8
+UC6 ..> UC2 : <<include>>
+UC8 ..> UC1 : <<extend>>
+PCM - -> UC4
+UC3 ..> UC2 : <<include>>
+UC4 ..> UC2 : <<include>>
+UC7 ..> UC2 : suspende
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 07:22:07 BRT 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.13.1+2-1-24.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

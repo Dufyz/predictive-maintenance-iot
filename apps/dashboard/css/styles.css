@@ -1,0 +1,177 @@
+:root {
+    --fundo: #f3f3f1;
+    --superficie: #ffffff;
+    --superficie-2: #f6f6f4;
+    --borda: #dcdcd8;
+    --grade: #ececea;
+    --texto: #1b1d20;
+    --texto-2: #5f646b;
+    --texto-3: #9a9ea4;
+    --rms: #2b6cb0;
+    --temp: #c2621d;
+
+    --cor-normal: #2f9e6b;
+    --cor-atencao: #d08a12;
+    --cor-critico: #d64545;
+    --cor-desconectado: #c0612b;
+    --cor-aguardando: #5b7bb5;
+    --cor-desligado: #8a8f98;
+    --cor-manutencao: #7c6bb8;
+
+    --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--fundo);
+    color: var(--texto);
+    margin: 0;
+    font-size: 14px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.85rem 1.5rem;
+    background: var(--superficie);
+    border-bottom: 1px solid var(--borda);
+}
+
+.logo { font-size: 1.1rem; font-weight: 700; }
+.logo-sub { font-size: 0.85rem; font-weight: 400; color: var(--texto-2); margin-left: 0.5rem; }
+
+.conexao { display: flex; align-items: center; gap: 0.45rem; color: var(--texto-2); font-size: 0.85rem; }
+.conexao::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--cor-desligado); }
+.status-online::before { background: var(--cor-normal); }
+.status-offline::before { background: var(--cor-critico); }
+
+.container { padding: 1.25rem 1.5rem 2rem; max-width: 1800px; margin: 0 auto; }
+
+.resumo {
+    display: flex;
+    background: var(--superficie);
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    max-width: 560px;
+}
+.resumo-item { flex: 1; display: flex; flex-direction: column; padding: 0.6rem 0.9rem; }
+.resumo-item + .resumo-item { border-left: 1px solid var(--borda); }
+.resumo-n { font-family: var(--mono); font-size: 1.3rem; font-weight: 600; }
+.resumo-l { color: var(--texto-2); font-size: 0.75rem; }
+.n-normal { color: var(--cor-normal); }
+.n-atencao { color: var(--cor-atencao); }
+.n-critico { color: var(--cor-critico); }
+.resumo-n.zero { color: var(--texto-3); }
+
+.vazio { color: var(--texto-2); }
+.vazio[hidden] { display: none; }
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(520px, 1fr));
+    gap: 1rem;
+}
+
+.asset-card {
+    background: var(--superficie);
+    border: 1px solid var(--borda);
+    border-left: 3px solid var(--cor-desligado);
+    border-radius: 8px;
+    padding: 1rem 1.1rem;
+}
+
+.asset-header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.asset-title { font-family: var(--mono); font-size: 1rem; font-weight: 600; margin: 0; }
+
+.decisao { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 600; font-size: 0.85rem; }
+.quadrado { display: inline-block; width: 8px; height: 8px; border-radius: 1px; background: var(--cor-desligado); }
+
+.metrics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin: 0.9rem 0;
+    padding: 0.6rem 0;
+    border-top: 1px solid var(--borda);
+    border-bottom: 1px solid var(--borda);
+}
+.metric-box { padding: 0 0.7rem; }
+.metric-box + .metric-box { border-left: 1px solid var(--borda); }
+.metric-label { font-size: 0.75rem; color: var(--texto-2); }
+.metric-value { font-family: var(--mono); font-size: 1.3rem; font-weight: 500; margin-top: 0.1rem; }
+
+.chart-titulo {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    color: var(--texto-2);
+    font-size: 0.8rem;
+    margin-top: 0.8rem;
+}
+.chart-titulo .atual { font-family: var(--mono); font-weight: 600; font-size: 0.85rem; }
+.atual-rms { color: var(--rms); }
+.atual-temp { color: var(--temp); }
+.chart-box { position: relative; height: 240px; margin-top: 0.3rem; }
+.chart-box.sem-dados canvas { visibility: hidden; }
+.chart-box.sem-dados::after {
+    content: "Sem dados suficientes para o gráfico";
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px dashed var(--borda);
+    border-radius: 4px;
+    color: var(--texto-3);
+    font-size: 0.8rem;
+}
+
+.historico-titulo { font-size: 0.8rem; font-weight: 500; color: var(--texto-2); margin: 1rem 0 0.3rem; }
+.historico { list-style: none; margin: 0; padding: 0; font-size: 0.85rem; }
+.historico li { display: flex; align-items: center; gap: 0.5rem; padding: 0.15rem 0; }
+.h-hora { font-family: var(--mono); color: var(--texto-3); font-size: 0.8rem; width: 5.5rem; }
+
+.manutencao { margin-top: 0.9rem; }
+.btn-manutencao {
+    width: 100%;
+    padding: 0.6rem;
+    border-radius: 6px;
+    border: 1px solid var(--texto);
+    background: transparent;
+    color: var(--texto);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+.btn-manutencao:hover { background: var(--superficie-2); }
+.btn-manutencao.ativo { background: var(--texto); color: var(--superficie); }
+.btn-manutencao:disabled { opacity: 0.6; cursor: progress; }
+.manutencao-hint { color: var(--texto-2); font-size: 0.8rem; margin: 0.4rem 0 0; }
+.manutencao-hint.erro { color: var(--cor-critico); }
+
+.timestamp { font-size: 0.75rem; color: var(--texto-3); margin-top: 0.8rem; }
+
+.state-normal { border-left-color: var(--cor-normal); }
+.state-atencao { border-left-color: var(--cor-atencao); }
+.state-critico { border-color: var(--cor-critico); border-left-color: var(--cor-critico); }
+.state-desconectado { border-left-color: var(--cor-desconectado); }
+.state-aguardando { border-left-color: var(--cor-aguardando); }
+.state-desligado { border-left-color: var(--cor-desligado); opacity: 0.65; }
+.state-manutencao { border-left-color: var(--cor-manutencao); }
+
+.state-normal .decisao { color: var(--cor-normal); }
+.state-atencao .decisao { color: var(--cor-atencao); }
+.state-critico .decisao { color: var(--cor-critico); }
+.state-desconectado .decisao { color: var(--cor-desconectado); }
+.state-aguardando .decisao { color: var(--cor-aguardando); }
+.state-desligado .decisao { color: var(--cor-desligado); }
+.state-manutencao .decisao { color: var(--cor-manutencao); }
+
+.decisao .quadrado { background: currentColor; }
+
+.desatualizado { opacity: 0.6; }
+.desatualizado .timestamp { color: var(--cor-desconectado); }
+.desatualizado .timestamp::after { content: " · consumer sem resposta"; }

@@ -1,0 +1,33 @@
+@startuml fisica
+!include _estilo.iuml
+title Visão física — Implantação do protótipo
+
+node "Máquina local" {
+  node "Wokwi para VS Code\nESP32, MPU6050,\n2× DS18B20, LED RGB" as Esp
+  node "Docker" {
+    node "Mosquitto\n:1883 / :9001" as Mosq
+    node "Consumer\n(Python)" as Cons
+    node "Nginx\n:8080" as Nginx
+    database "TimescaleDB\n:5432" as TSDB
+  }
+}
+
+cloud "Alternativa: site do Wokwi" {
+  node "ESP32 no navegador" as EspWeb
+  node "ngrok\n(túnel TCP)" as Ngrok
+}
+
+rectangle "Usuários" {
+  node "Navegador" as Browser
+  node "Celular\n(Expo Go / APK)\napp + acelerômetro" as Phone
+}
+
+Esp --> Mosq : MQTT 1883\n(host.wokwi.internal)
+EspWeb --> Ngrok : MQTT
+Ngrok --> Mosq : MQTT 1883
+Cons --> Mosq : MQTT 1883
+Cons --> TSDB : PostgreSQL 5432
+Browser --> Nginx : HTTP
+Browser --> Mosq : WS 9001
+Phone --> Mosq : WS 9001 (Wi-Fi local)
+@enduml

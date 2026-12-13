@@ -1,0 +1,52 @@
+@startuml desenvolvimento
+!include _estilo.iuml
+title Visão de desenvolvimento — Componentes do repositório
+
+package "apps/publisher/  (MicroPython)" {
+  component "main.py\nlaço principal, LED" as PMain
+  component "sensores.py\nleitura e indicadores" as PSens
+  component "evento.py\ncontrato, buffer, MQTT" as PEv
+  PMain --> PSens
+  PMain --> PEv
+}
+
+package "apps/broker/  (Mosquitto, auth + ACL)" {
+  rectangle "pdm/<deviceId>/...\neventos" as T1 #FEF3C7
+  rectangle "consumer/<entityId>/decisao\ndecisões" as T2 #FEF3C7
+  rectangle "app/<entityId>/comando\ncomandos" as T3 #FEF3C7
+  rectangle "consumer/<entityId>/manutencao\nestado retido" as T4 #FEF3C7
+}
+
+package "apps/consumer/  (Python)" {
+  component "main.py\njanela, regra e manutenção" as CMain
+  component "db.py + db/schema.sql\npersistência" as CDb
+  CMain --> CDb
+}
+
+package "apps/dashboard/  (HTML/JS)" {
+  component "app.js\nvisualização e comando" as DApp
+}
+
+package "apps/mobile/  (React Native / Expo)" {
+  component "useMqtt.ts\nconexão, alertas, comando" as MApp
+  component "App.tsx, AtivoCard.tsx\nativos e ajustes" as MUi
+  component "useSensorVibracao.ts\nsensor.ts" as MSens
+  MUi --> MApp
+  MUi --> MSens
+}
+
+database "TimescaleDB" as TSDB
+CDb --> TSDB : grava
+
+PEv --> T1 : publica
+MSens --> T1 : publica (pdm/mobile/...)
+CMain --> T1 : assina
+CMain --> T2 : publica
+CMain --> T3 : assina
+CMain --> T4 : publica
+PEv --> T4 : assina
+DApp --> T2 : assina
+DApp --> T3 : publica
+MApp --> T2 : assina
+MApp --> T3 : publica
+@enduml

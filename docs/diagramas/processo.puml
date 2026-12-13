@@ -1,0 +1,57 @@
+@startuml processo
+!include _estilo.iuml
+title Visão de processo — Da medição às interfaces
+
+participant "Nó ESP32" as No
+participant "Broker\nMosquitto" as Broker
+participant "Consumer\n(hub)" as Hub
+participant "Dashboard\nweb" as Dash
+participant "App\nmobile" as App
+database "TimescaleDB" as DB
+
+loop a cada 2 s (vibração e temperatura)
+  No -> No : mede, calcula indicadores\ne guarda evento no buffer
+  No -> Broker : publica evento (QoS 1)
+  Broker --> No : confirmação (PUBACK)
+  Broker -> Hub : evento
+  Hub -> Hub : descarta duplicata\ne adiciona à janela
+  Hub ->> DB : grava medição\n(em lote, assíncrono)
+end
+
+loop a cada 2 s
+  Hub -> Hub : aplica regra sobre a janela\n→ NORMAL / ATENCAO / CRITICO ...
+  Hub -> Broker : publica decisão (retida)
+  Broker -> Dash : decisão
+  Broker -> App : decisão
+  Dash -> Dash : atualiza card e gráfico
+  App -> App : atualiza card;\nvibra se entrou em CRITICO
+  opt decisão mudou
+    Hub ->> DB : grava decisão
+  end
+end
+
+group Manutenção (app ou dashboard)
+  App -> Broker : app/<ativo>/comando\nINICIAR_MANUTENCAO
+  Broker -> Hub : comando
+  Hub -> Hub : valida e suspende\no diagnóstico
+  Hub -> Broker : consumer/<ativo>/manutencao\n(retido)
+  Broker -> No : estado de manutenção
+  No -> No : LED branco piscando
+  Hub -> Broker : decisão MANUTENCAO
+  note over Hub : ao encerrar, a linha de\nbase é reaprendida
+end
+
+group Celular como sensor
+  App -> Broker : pdm/mobile/<id>/medicao/vibracao\n(mesmo contrato v1)
+  Broker -> Hub : evento
+  Hub -> Hub : avalia o ativo celular-<id>\n(ΔT emprestado da máquina, se houver)
+end
+
+group Queda de enlace
+  No -x Broker : conexão perdida
+  Broker -> Hub : status OFFLINE (last will)
+  No -> No : continua medindo,\nacumula eventos no buffer
+  Hub -> Dash : SEM_COMUNICACAO\n(via broker, após 15 s)
+  No -> Broker : reconecta e reenvia o buffer
+end
+@enduml
